@@ -43,4 +43,3 @@ Features that could be added in the future:
   - A more robust tutorial of the mechanics.
   - A tutorial for rolling base ability scores.
   - A resource list for new players.
-  - 
